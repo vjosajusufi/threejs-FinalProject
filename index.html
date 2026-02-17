@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blue Tower – Arabati Baba Teqe</title>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      font-family: "Georgia", "Times New Roman", serif;
+      background: #000;
+    }
+
+    canvas {
+      display: block;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    /* ===== MUSEUM PANEL ===== */
+    .museum-panel {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) scale(0.95);
+      width: 460px;
+      background: #f7f4ef;
+      color: #1c1c1c;
+      padding: 28px;
+      border-radius: 14px;
+      z-index: 20;
+      box-shadow: 0 30px 60px rgba(0,0,0,0.35);
+      opacity: 0;
+      transition: all 0.35s ease;
+    }
+
+    .museum-panel.show {
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+    }
+
+    .museum-header h1 {
+      margin: 0;
+      font-size: 26px;
+      letter-spacing: 0.5px;
+    }
+
+    .museum-header h3 {
+      margin: 6px 0 18px;
+      font-weight: normal;
+      color: #555;
+    }
+
+    .museum-body p {
+      line-height: 1.65;
+      margin-bottom: 14px;
+      font-size: 15px;
+    }
+
+    .museum-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 22px;
+      font-size: 13px;
+      color: #444;
+    }
+
+    .museum-footer button {
+      padding: 6px 14px;
+      background: transparent;
+      border: 1px solid #aaa;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .museum-footer button:hover {
+      background: #eae6de;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- MUSEUM-STYLE INFO PANEL -->
+  <div id="towerInfo" class="museum-panel hidden">
+    <div class="museum-header">
+      <h1>Blue Tower</h1>
+      <h3>Arabati Baba Teqe, Tetovo</h3>
+    </div>
+
+    <div class="museum-body">
+      <p>
+        The Blue Tower is one of the most recognizable structures within the
+        Arabati Baba Teqe complex. Built during the Ottoman period, it reflects
+        the spiritual and architectural identity.
+      </p>
+
+      <p>
+        The stone base symbolizes strength and permanence, while the blue-painted
+        wooden upper structure represents spirituality, tranquility, and devotion.
+      </p>
+    </div>
+
+    <div class="museum-footer">
+      <span>📍 Tetovo, North Macedonia</span>
+      <span>Ottoman Period</span>
+      <button id="closeInfo">Close</button>
+    </div>
+  </div>
+
+  <!-- THREE.JS -->
+  <script type="module" src="./main.js"></script>
+
+</body>
+</html>
